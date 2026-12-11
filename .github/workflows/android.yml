@@ -1,0 +1,105 @@
+name: Android release (signed)
+
+# Builds Lugha Zetu for Android and signs it with the Pizza Technologies release key.
+# The key never lives in the repository: it comes from these repository secrets
+# (Settings → Secrets and variables → Actions → New repository secret):
+#   ANDROID_KEYSTORE_BASE64    the .jks file, base64-encoded
+#   ANDROID_KEYSTORE_PASSWORD  the keystore password
+#   ANDROID_KEY_ALIAS          the key alias (e.g. lughazetu)
+#   ANDROID_KEY_PASSWORD       the key password (same as the keystore password unless you chose another)
+# Output: a signed APK (share or sideload) and a signed AAB (upload to Google Play).
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'android/**'
+      - 'src/**'
+      - 'public/**'
+      - 'capacitor.config.json'
+      - 'package.json'
+      - '.github/workflows/android.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      HAS_KEY: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
+    steps:
+      - name: Signing key not set up yet
+        if: env.HAS_KEY != 'true'
+        run: |
+          echo "::warning title=Android signing key missing::Add the ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS and ANDROID_KEY_PASSWORD repository secrets to build a signed release. See the README section 'Official Android signing'."
+
+      - uses: actions/checkout@v4
+        if: env.HAS_KEY == 'true'
+
+      - uses: actions/setup-node@v4
+        if: env.HAS_KEY == 'true'
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        if: env.HAS_KEY == 'true'
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+
+      - name: Build the web app and sync Android
+        if: env.HAS_KEY == 'true'
+        run: |
+          npm ci
+          npx vite build
+          npx cap sync android
+
+      - name: Install the release key (from secrets)
+        if: env.HAS_KEY == 'true'
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          echo "$KEYSTORE_B64" | base64 --decode > "$RUNNER_TEMP/release.jks"
+          {
+            echo "storeFile=$RUNNER_TEMP/release.jks"
+            echo "storePassword=$STORE_PASSWORD"
+            echo "keyAlias=$KEY_ALIAS"
+            echo "keyPassword=${KEY_PASSWORD:-$STORE_PASSWORD}"
+          } > android/keystore.properties
+
+      - name: Build signed APK and AAB
+        if: env.HAS_KEY == 'true'
+        working-directory: android
+        run: ./gradlew assembleRelease bundleRelease --no-daemon
+
+      - name: Verify the signature
+        if: env.HAS_KEY == 'true'
+        run: |
+          APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          "$APKSIGNER" verify --print-certs android/app/build/outputs/apk/release/app-release.apk | tee signer.txt
+          grep -q "Signer #1 certificate DN" signer.txt
+          echo "### Signed by" >> "$GITHUB_STEP_SUMMARY"
+          grep "certificate DN\|SHA-256 digest" signer.txt >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Name the files
+        if: env.HAS_KEY == 'true'
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          mkdir -p release
+          cp android/app/build/outputs/apk/release/app-release.apk "release/LughaZetu-$VERSION.apk"
+          cp android/app/build/outputs/bundle/release/app-release.aab "release/LughaZetu-$VERSION.aab"
+          ls -la release
+
+      - uses: actions/upload-artifact@v4
+        if: env.HAS_KEY == 'true'
+        with:
+          name: LughaZetu-Android
+          path: release/*
+          if-no-files-found: error
+
+      - name: Remove the key from the runner
+        if: always() && env.HAS_KEY == 'true'
+        run: rm -f "$RUNNER_TEMP/release.jks" android/keystore.properties

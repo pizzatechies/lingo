@@ -128,6 +128,27 @@ Online features (leagues, friends, teams, sync, community) need a hosted server.
 `VITE_API_BASE=https://your-server.example npm run android:apk`. The server already allows the app's origin via CORS
 (`CORS_ORIGINS` overrides the list). Without a server the app runs fully offline.
 
+## Official Android signing (Pizza Technologies key)
+
+Releases are signed by the **"Android release (signed)"** GitHub Actions workflow with a key that only Pizza Technologies holds.
+The key is never committed: it lives in encrypted repository secrets.
+
+1. **Create the key on your own computer** (needs Java; keep the file and passwords safe — losing them means you can never update the app):
+   ```bash
+   keytool -genkeypair -v -keystore pizza-technologies.jks -alias lughazetu -keyalg RSA -keysize 4096 -validity 10000 -dname "CN=Pizza Technologies, O=Pizza Technologies, C=KE"
+   ```
+2. **Base64-encode it** for the secret:
+   - macOS: `base64 -i pizza-technologies.jks | pbcopy`
+   - Linux: `base64 -w0 pizza-technologies.jks`
+   - Windows (PowerShell): `[Convert]::ToBase64String([IO.File]::ReadAllBytes("pizza-technologies.jks")) | Set-Clipboard`
+3. **Add four repository secrets** (GitHub → Settings → Secrets and variables → Actions → New repository secret):
+   `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` (`lughazetu`), `ANDROID_KEY_PASSWORD`.
+4. **Run the workflow** (Actions → Android release (signed) → Run workflow). Download the **LughaZetu-Android** artifact:
+   the `.apk` is for sharing and sideloading, the `.aab` is for Google Play. The run summary shows the signing certificate.
+
+Back the key up in at least two safe places (e.g. a password manager plus an offline copy). For Google Play, use it as your
+upload key and enable Play App Signing so Google keeps the final signing key.
+
 ## Tests
 
 ```bash
