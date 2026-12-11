@@ -1,0 +1,48 @@
+{
+ "sw.w.jambo": {
+  "t": "chamgei"
+ },
+ "sw.w.asante": {
+  "t": "kongoi"
+ },
+ "sw.s.asante-sana": {
+  "t": "Kongoi missing.",
+  "alts": [
+   "Kongoi mising."
+  ]
+ },
+ "sw.w.nzuri": {
+  "t": "kararan",
+  "note": "Also 'beautiful'."
+ },
+ "sw.w.moja": {
+  "t": "agenge"
+ },
+ "sw.w.mbili": {
+  "t": "aeng'"
+ },
+ "sw.w.tatu": {
+  "t": "somok"
+ },
+ "sw.w.nne": {
+  "t": "angwan"
+ },
+ "sw.w.tano": {
+  "t": "mut"
+ },
+ "sw.w.sita": {
+  "t": "lo"
+ },
+ "sw.w.saba": {
+  "t": "tisap"
+ },
+ "sw.w.nane": {
+  "t": "sisit"
+ },
+ "sw.w.tisa": {
+  "t": "sogol"
+ },
+ "sw.w.kumi": {
+  "t": "taman"
+ }
+}

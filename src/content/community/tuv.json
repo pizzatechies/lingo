@@ -1,0 +1,29 @@
+{
+ "sw.w.jambo": {
+  "t": "ejoka"
+ },
+ "sw.w.nzuri": {
+  "t": "ejok"
+ },
+ "sw.w.asante": {
+  "t": "alakara"
+ },
+ "sw.s.nzuri-sana": {
+  "t": "Ejok noi."
+ },
+ "sw.s.asante-sana": {
+  "t": "Alakara noi."
+ },
+ "sw.w.mama": {
+  "t": "toto"
+ },
+ "sw.w.baba": {
+  "t": "papa"
+ },
+ "sw.w.mtoto": {
+  "t": "ikoku"
+ },
+ "sw.w.watoto": {
+  "t": "ngidwe"
+ }
+}

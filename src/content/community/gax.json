@@ -1,75 +1,469 @@
 {
-  "sw.w.nzuri": { "t": "gaarii" },
-  "sw.w.asante": { "t": "galatoomi" },
-  "sw.s.habari-yako": { "t": "Akkam jirta?" },
-  "sw.s.nzuri-sana": { "t": "Baay'ee gaarii." },
-  "sw.s.asante-sana": { "t": "Galatoomi baay'ee." },
-
-  "sw.w.asubuhi": { "t": "ganama" },
-  "sw.w.mchana": { "t": "guyyaa", "note": "Also means 'day'." },
-  "sw.w.jioni": { "t": "galgala" },
-  "sw.w.usiku": { "t": "halkan" },
-  "sw.w.salama": { "t": "nagaa" },
-  "sw.s.habari-za-asubuhi": { "t": "Akkam bultan?", "note": "Morning greeting: literally 'how did you spend the night?'" },
-  "sw.s.usiku-mwema": { "t": "Halkan gaarii." },
-
-  "sw.w.ndiyo": { "t": "eeyyee", "alts": ["ee"] },
-  "sw.w.hapana": { "t": "lakki" },
-
-  "sw.w.kwaheri": { "t": "nagaatti" },
-  "sw.w.kesho": { "t": "boru" },
-  "sw.w.rafiki": { "t": "michuu" },
-  "sw.s.tutaonana-kesho": { "t": "Boru wal argina." },
-
-  "sw.w.mimi": { "t": "ani" },
-  "sw.w.wewe": { "t": "ati" },
-  "sw.w.jina": { "t": "maqaa" },
-  "sw.s.jina-langu-ni-amina": { "t": "Maqaan koo Amiinaa dha." },
-  "sw.s.jina-lako-ni-nani": { "t": "Maqaan kee eenyu?" },
-
-  "sw.w.wapi": { "t": "eessa" },
-  "sw.w.kenya": { "t": "Keeniyaa" },
-  "sw.s.unatoka-wapi": { "t": "Eessaa dhufte?" },
-  "sw.s.ninatoka-kenya": { "t": "Keeniyaa irraa dhufe." },
-
-  "sw.w.mwalimu": { "t": "barsiisaa" },
-  "sw.w.mwanafunzi": { "t": "barataa" },
-  "sw.w.kazi": { "t": "hojii" },
-  "sw.s.mimi-ni-mwalimu": { "t": "Ani barsiisaa dha." },
-
-  "sw.w.mama": { "t": "haadha" },
-  "sw.w.baba": { "t": "abbaa" },
-  "sw.w.mtoto": { "t": "mucaa" },
-  "sw.w.watoto": { "t": "ijoollee" },
-  "sw.w.familia": { "t": "maatii" },
-  "sw.w.nyumba": { "t": "mana" },
-  "sw.s.huyu-ni-mama-yangu": { "t": "Kun haadha kooti." },
-  "sw.s.huyu-ni-baba-yangu": { "t": "Kun abbaa kooti." },
-
-  "sw.w.kaka": { "t": "obboleessa" },
-  "sw.w.dada": { "t": "obboleettii" },
-  "sw.w.bibi": { "t": "akkoo" },
-  "sw.w.babu": { "t": "akaakayyuu" },
-
-  "sw.w.moja": { "t": "tokko" },
-  "sw.w.mbili": { "t": "lama" },
-  "sw.w.tatu": { "t": "sadii" },
-  "sw.w.nne": { "t": "afur" },
-  "sw.w.tano": { "t": "shan" },
-  "sw.s.moja-mbili-tatu": { "t": "Tokko, lama, sadii." },
-  "sw.w.sita": { "t": "jaha" },
-  "sw.w.saba": { "t": "torba" },
-  "sw.w.nane": { "t": "saddeet" },
-  "sw.w.tisa": { "t": "sagal" },
-  "sw.w.kumi": { "t": "kudhan" },
-
-  "sw.w.maji": { "t": "bishaan" },
-  "sw.w.chai": { "t": "shaayii" },
-  "sw.w.maziwa": { "t": "aannan" },
-  "sw.s.ninataka-maji": { "t": "Bishaan barbaada." },
-
-  "sw.w.chakula": { "t": "nyaata" },
-  "sw.w.mkate": { "t": "daabboo" },
-  "sw.w.nyama": { "t": "foon" },
-  "sw.w.samaki": { "t": "qurxummii" }
+ "sw.w.nzuri": {
+  "t": "gaarii"
+ },
+ "sw.w.asante": {
+  "t": "galatoomi"
+ },
+ "sw.s.habari-yako": {
+  "t": "Akkam jirta?"
+ },
+ "sw.s.nzuri-sana": {
+  "t": "Baay'ee gaarii."
+ },
+ "sw.s.asante-sana": {
+  "t": "Galatoomi baay'ee."
+ },
+ "sw.w.asubuhi": {
+  "t": "ganama"
+ },
+ "sw.w.mchana": {
+  "t": "guyyaa",
+  "note": "Also means 'day'."
+ },
+ "sw.w.jioni": {
+  "t": "galgala"
+ },
+ "sw.w.usiku": {
+  "t": "halkan"
+ },
+ "sw.w.salama": {
+  "t": "nagaa"
+ },
+ "sw.s.habari-za-asubuhi": {
+  "t": "Akkam bultan?",
+  "note": "Morning greeting: literally 'how did you spend the night?'"
+ },
+ "sw.s.usiku-mwema": {
+  "t": "Halkan gaarii."
+ },
+ "sw.w.ndiyo": {
+  "t": "eeyyee",
+  "alts": [
+   "ee"
+  ]
+ },
+ "sw.w.hapana": {
+  "t": "lakki"
+ },
+ "sw.w.kwaheri": {
+  "t": "nagaatti"
+ },
+ "sw.w.kesho": {
+  "t": "boru"
+ },
+ "sw.w.rafiki": {
+  "t": "michuu"
+ },
+ "sw.s.tutaonana-kesho": {
+  "t": "Boru wal argina."
+ },
+ "sw.w.mimi": {
+  "t": "ani"
+ },
+ "sw.w.wewe": {
+  "t": "ati"
+ },
+ "sw.w.jina": {
+  "t": "maqaa"
+ },
+ "sw.s.jina-langu-ni-amina": {
+  "t": "Maqaan koo Amiinaa dha."
+ },
+ "sw.s.jina-lako-ni-nani": {
+  "t": "Maqaan kee eenyu?"
+ },
+ "sw.w.wapi": {
+  "t": "eessa"
+ },
+ "sw.w.kenya": {
+  "t": "Keeniyaa"
+ },
+ "sw.s.unatoka-wapi": {
+  "t": "Eessaa dhufte?"
+ },
+ "sw.s.ninatoka-kenya": {
+  "t": "Keeniyaa irraa dhufe."
+ },
+ "sw.w.mwalimu": {
+  "t": "barsiisaa"
+ },
+ "sw.w.mwanafunzi": {
+  "t": "barataa"
+ },
+ "sw.w.kazi": {
+  "t": "hojii"
+ },
+ "sw.s.mimi-ni-mwalimu": {
+  "t": "Ani barsiisaa dha."
+ },
+ "sw.w.mama": {
+  "t": "haadha"
+ },
+ "sw.w.baba": {
+  "t": "abbaa"
+ },
+ "sw.w.mtoto": {
+  "t": "mucaa"
+ },
+ "sw.w.watoto": {
+  "t": "ijoollee"
+ },
+ "sw.w.familia": {
+  "t": "maatii"
+ },
+ "sw.w.nyumba": {
+  "t": "mana"
+ },
+ "sw.s.huyu-ni-mama-yangu": {
+  "t": "Kun haadha kooti."
+ },
+ "sw.s.huyu-ni-baba-yangu": {
+  "t": "Kun abbaa kooti."
+ },
+ "sw.w.kaka": {
+  "t": "obboleessa"
+ },
+ "sw.w.dada": {
+  "t": "obboleettii"
+ },
+ "sw.w.bibi": {
+  "t": "akkoo"
+ },
+ "sw.w.babu": {
+  "t": "akaakayyuu"
+ },
+ "sw.w.moja": {
+  "t": "tokko"
+ },
+ "sw.w.mbili": {
+  "t": "lama"
+ },
+ "sw.w.tatu": {
+  "t": "sadii"
+ },
+ "sw.w.nne": {
+  "t": "afur"
+ },
+ "sw.w.tano": {
+  "t": "shan"
+ },
+ "sw.s.moja-mbili-tatu": {
+  "t": "Tokko, lama, sadii."
+ },
+ "sw.w.sita": {
+  "t": "jaha"
+ },
+ "sw.w.saba": {
+  "t": "torba"
+ },
+ "sw.w.nane": {
+  "t": "saddeet"
+ },
+ "sw.w.tisa": {
+  "t": "sagal"
+ },
+ "sw.w.kumi": {
+  "t": "kudhan"
+ },
+ "sw.w.maji": {
+  "t": "bishaan"
+ },
+ "sw.w.chai": {
+  "t": "shaayii"
+ },
+ "sw.w.maziwa": {
+  "t": "aannan"
+ },
+ "sw.s.ninataka-maji": {
+  "t": "Bishaan barbaada."
+ },
+ "sw.w.chakula": {
+  "t": "nyaata"
+ },
+ "sw.w.mkate": {
+  "t": "daabboo"
+ },
+ "sw.w.nyama": {
+  "t": "foon"
+ },
+ "sw.w.samaki": {
+  "t": "qurxummii"
+ },
+ "sw.w.soko": {
+  "t": "gabaa"
+ },
+ "sw.w.pesa": {
+  "t": "qarshii"
+ },
+ "sw.w.bei": {
+  "t": "gatii"
+ },
+ "sw.w.kununua": {
+  "t": "bitachuu"
+ },
+ "sw.w.kuuza": {
+  "t": "gurguruu"
+ },
+ "sw.w.ndizi": {
+  "t": "muuzii"
+ },
+ "sw.w.embe": {
+  "t": "maangoo"
+ },
+ "sw.w.chungwa": {
+  "t": "burtukaana"
+ },
+ "sw.w.nyanya": {
+  "t": "timaatima"
+ },
+ "sw.w.matunda": {
+  "t": "fuduraa"
+ },
+ "sw.w.ghali": {
+  "t": "qaalii"
+ },
+ "sw.w.rahisi": {
+  "t": "rakasa"
+ },
+ "sw.w.kidogo": {
+  "t": "xiqqoo"
+ },
+ "sw.w.sawa": {
+  "t": "tole"
+ },
+ "sw.w.leo": {
+  "t": "har'a"
+ },
+ "sw.w.jana": {
+  "t": "kaleessa"
+ },
+ "sw.w.sasa": {
+  "t": "amma"
+ },
+ "sw.w.wiki": {
+  "t": "torban"
+ },
+ "sw.w.siku": {
+  "t": "guyyaa"
+ },
+ "sw.w.kuamka": {
+  "t": "ka'uu"
+ },
+ "sw.w.kulala": {
+  "t": "rafuu"
+ },
+ "sw.w.kurudi": {
+  "t": "deebi'uu"
+ },
+ "sw.w.kusoma": {
+  "t": "barachuu"
+ },
+ "sw.w.kushoto": {
+  "t": "bitaa"
+ },
+ "sw.w.kulia": {
+  "t": "mirga"
+ },
+ "sw.w.karibu~near": {
+  "t": "dhihoo"
+ },
+ "sw.w.mbali": {
+  "t": "fagoo"
+ },
+ "sw.w.hapa": {
+  "t": "asii"
+ },
+ "sw.w.pale": {
+  "t": "achi"
+ },
+ "sw.w.simba": {
+  "t": "leenca"
+ },
+ "sw.w.tembo": {
+  "t": "arba"
+ },
+ "sw.w.twiga": {
+  "t": "sattawwaa"
+ },
+ "sw.w.pundamilia": {
+  "t": "harree diidaa"
+ },
+ "sw.w.mbwa": {
+  "t": "saree"
+ },
+ "sw.w.paka": {
+  "t": "adurree"
+ },
+ "sw.w.ngombe": {
+  "t": "sa'a"
+ },
+ "sw.w.mbuzi": {
+  "t": "re'ee"
+ },
+ "sw.w.kuku": {
+  "t": "lukkuu"
+ },
+ "sw.w.kondoo": {
+  "t": "hoolaa"
+ },
+ "sw.w.chui": {
+  "t": "qeerransa"
+ },
+ "sw.w.nyati": {
+  "t": "gafarsa"
+ },
+ "sw.w.fisi": {
+  "t": "waraabessa"
+ },
+ "sw.w.nyani": {
+  "t": "jaldeessa"
+ },
+ "sw.w.kichwa": {
+  "t": "mataa"
+ },
+ "sw.w.mkono": {
+  "t": "harka"
+ },
+ "sw.w.mguu": {
+  "t": "miila"
+ },
+ "sw.w.jicho": {
+  "t": "ija"
+ },
+ "sw.w.sikio": {
+  "t": "gurra"
+ },
+ "sw.w.pua": {
+  "t": "funyaan"
+ },
+ "sw.w.tumbo": {
+  "t": "garaa"
+ },
+ "sw.w.hospitali": {
+  "t": "hospitaala"
+ },
+ "sw.w.dawa": {
+  "t": "qoricha"
+ },
+ "sw.w.homa": {
+  "t": "busaa"
+ },
+ "sw.w.mgonjwa": {
+  "t": "dhukkubsataa"
+ },
+ "sw.w.rangi": {
+  "t": "halluu"
+ },
+ "sw.w.nyekundu": {
+  "t": "diimaa"
+ },
+ "sw.w.nyeupe": {
+  "t": "adii"
+ },
+ "sw.w.nyeusi": {
+  "t": "gurraacha"
+ },
+ "sw.w.kijani": {
+  "t": "magariisa"
+ },
+ "sw.w.njano": {
+  "t": "keelloo"
+ },
+ "sw.w.sijui": {
+  "t": "hin beeku"
+ },
+ "sw.w.sielewi": {
+  "t": "hin hubanne"
+ },
+ "sw.w.sipendi": {
+  "t": "hin jaalladhu"
+ },
+ "sw.w.polepole": {
+  "t": "suuta"
+ },
+ "sw.w.nchi": {
+  "t": "biyya"
+ },
+ "sw.w.bendera": {
+  "t": "alaabaa"
+ },
+ "sw.w.mlima": {
+  "t": "tulluu"
+ },
+ "sw.w.ziwa": {
+  "t": "haroo"
+ },
+ "sw.w.bahari": {
+  "t": "galaana"
+ },
+ "sw.w.jua": {
+  "t": "aduu"
+ },
+ "sw.w.mvua": {
+  "t": "rooba"
+ },
+ "sw.w.upepo": {
+  "t": "bubbee"
+ },
+ "sw.w.baridi": {
+  "t": "qabbana"
+ },
+ "sw.w.joto": {
+  "t": "ho'a"
+ },
+ "sw.w.mawingu": {
+  "t": "duumessa"
+ },
+ "sw.w.shule": {
+  "t": "mana barumsaa"
+ },
+ "sw.w.kitabu": {
+  "t": "kitaaba"
+ },
+ "sw.w.kalamu": {
+  "t": "qalama"
+ },
+ "sw.w.karatasi": {
+  "t": "waraqaa"
+ },
+ "sw.w.swali": {
+  "t": "gaaffii"
+ },
+ "sw.w.jibu": {
+  "t": "deebii"
+ },
+ "sw.w.kujifunza": {
+  "t": "barachuu"
+ },
+ "sw.w.kufundisha": {
+  "t": "barsiisuu"
+ },
+ "sw.w.furaha": {
+  "t": "gammachuu"
+ },
+ "sw.w.huzuni": {
+  "t": "gadda"
+ },
+ "sw.w.hasira": {
+  "t": "aarii"
+ },
+ "sw.w.hofu": {
+  "t": "sodaa"
+ },
+ "sw.w.upendo": {
+  "t": "jaalala"
+ },
+ "sw.w.nguo": {
+  "t": "uffata"
+ },
+ "sw.w.shati": {
+  "t": "kaamisaa"
+ },
+ "sw.w.suruali": {
+  "t": "surree"
+ },
+ "sw.w.viatu": {
+  "t": "kophee"
+ }
 }
