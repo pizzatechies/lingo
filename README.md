@@ -133,21 +133,17 @@ Online features (leagues, friends, teams, sync, community) need a hosted server.
 Releases are signed by the **"Android release (signed)"** GitHub Actions workflow with a key that only Pizza Technologies holds.
 The key is never committed: it lives in encrypted repository secrets.
 
-1. **Create the key on your own computer** (needs Java; keep the file and passwords safe — losing them means you can never update the app):
-   ```bash
-   keytool -genkeypair -v -keystore pizza-technologies.jks -alias lughazetu -keyalg RSA -keysize 4096 -validity 10000 -dname "CN=Pizza Technologies, O=Pizza Technologies, C=KE"
-   ```
-2. **Base64-encode it** for the secret:
-   - macOS: `base64 -i pizza-technologies.jks | pbcopy`
-   - Linux: `base64 -w0 pizza-technologies.jks`
-   - Windows (PowerShell): `[Convert]::ToBase64String([IO.File]::ReadAllBytes("pizza-technologies.jks")) | Set-Clipboard`
-3. **Add four repository secrets** (GitHub → Settings → Secrets and variables → Actions → New repository secret):
-   `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` (`lughazetu`), `ANDROID_KEY_PASSWORD`.
-4. **Run the workflow** (Actions → Android release (signed) → Run workflow). Download the **LughaZetu-Android** artifact:
-   the `.apk` is for sharing and sideloading, the `.aab` is for Google Play. The run summary shows the signing certificate.
+**Create the key with one script** (needs Java — free from https://adoptium.net):
 
-Back the key up in at least two safe places (e.g. a password manager plus an offline copy). For Google Play, use it as your
-upload key and enable Play App Signing so Google keeps the final signing key.
+- Mac / Linux: `bash scripts/create-signing-key.sh`
+- Windows: `powershell -ExecutionPolicy Bypass -File scripts\create-signing-key.ps1`
+
+It asks for a password, creates `pizza-technologies.jks`, and adds the four GitHub secrets automatically if the
+GitHub CLI (`gh`) is installed and signed in — otherwise it copies the key to your clipboard and prints exactly what to paste at
+GitHub → Settings → Secrets and variables → Actions. Then run **Actions → Android release (signed) → Run workflow** and download
+the **LughaZetu-Android** artifact (`.apk` to share, `.aab` for Google Play).
+
+**Back up `pizza-technologies.jks` and the password in two safe places** — without them the app can never be updated.
 
 ## Tests
 
