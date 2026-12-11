@@ -52,7 +52,7 @@ export const LANGUAGES: KenyanLanguage[] = [
   { id: 'oki', name: 'Ogiek', family: 'Nilotic', region: 'Mau Forest · Mt Elgon' },
   // Cushitic
   { id: 'so', name: 'Af-Soomaali', family: 'Cushitic', region: 'North Eastern Kenya', community: '~2.8M people', course: 'so' },
-  { id: 'gax', name: 'Afaan Borana', family: 'Cushitic', region: 'Marsabit · Isiolo' },
+  { id: 'gax', name: 'Afaan Borana', family: 'Cushitic', region: 'Marsabit · Isiolo', note: 'Starter lessons use Oromo forms shared by Afaan Borana. Borana speakers: please correct regional words and add more in the course builder.' },
   { id: 'rel', name: 'Rendille', family: 'Cushitic', region: 'Marsabit' },
   { id: 'gabra', name: 'Gabra', family: 'Cushitic', region: 'Marsabit' },
   { id: 'orc', name: 'Orma', family: 'Cushitic', region: 'Tana River' },

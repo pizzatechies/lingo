@@ -3,7 +3,8 @@
   "appName": "Lugha Zetu",
   "webDir": "dist/client",
   "android": {
-    "backgroundColor": "#FFF8F0"
+    "backgroundColor": "#FFF8F0",
+    "adjustMarginsForEdgeToEdge": "auto"
   },
   "ios": {
     "contentInset": "never",

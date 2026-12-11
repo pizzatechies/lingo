@@ -1,8 +1,8 @@
 {
   "name": "lugha-zetu",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "private": true,
-  "description": "Lugha Zetu by Pizza Technologies — learn Kenyan languages. Free, offline-first, community-powered.",
+  "description": "Lugha Zetu by Pizza Technologies \u2014 learn Kenyan languages. Free, offline-first, community-powered.",
   "type": "module",
   "engines": {
     "node": ">=22.13"
@@ -18,7 +18,8 @@
     "test:e2e": "node tests/e2e/smoke.cjs",
     "android:sync": "vite build && cap sync android",
     "android:apk": "npm run android:sync && cd android && ./gradlew assembleRelease",
-    "android:apk:debug": "npm run android:sync && cd android && ./gradlew assembleDebug"
+    "android:apk:debug": "npm run android:sync && cd android && ./gradlew assembleDebug",
+    "android:aab": "npm run android:sync && cd android && ./gradlew bundleRelease"
   },
   "dependencies": {
     "@capacitor-community/text-to-speech": "^6.1.0",

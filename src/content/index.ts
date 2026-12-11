@@ -23,7 +23,10 @@ const loaders: Record<CourseId, () => Promise<{ default: Course }>> = {
 };
 
 /** Translations approved by the Lugha Zetu team and bundled with the app (src/content/community/<lang>.json). */
-const bundled = import.meta.glob<Translations>('./community/*.json', { import: 'default' });
+const bundledAll = import.meta.glob<Translations>('./community/*.json', { import: 'default', eager: true });
+const bundled: Record<string, () => Promise<Translations>> = Object.fromEntries(Object.entries(bundledAll).map(([k, v]) => [k, async () => v]));
+/** Translations shipped with the app for a language (counted in language pickers). */
+export const bundledTranslations = (id: string): Translations => bundledAll[`./community/${id}.json`] ?? {};
 const TR_KEY = 'lugha-tr-';
 /** Server-approved translations, cached so community courses work offline. */
 export function cachedTranslations(id: string): Translations {

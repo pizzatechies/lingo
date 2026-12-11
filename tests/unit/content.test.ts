@@ -142,3 +142,21 @@ describe('room for improvement', () => {
     expect(extendWithCommunity(ki, languageById('ki')!, sw, {})).toBe(ki);
   });
 });
+
+describe('languages taught to the app', () => {
+  it('every bundled translation points at a real Kiswahili item and builds playable lessons', async () => {
+    const fs = await import('node:fs');
+    const path = await import('node:path');
+    const dir = path.resolve(__dirname, '../../src/content/community');
+    const ids = new Set(sourceItems(sw).map((x) => x.item.id));
+    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+      const lang = f.replace('.json', '');
+      const tr = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+      for (const k of Object.keys(tr)) expect(ids.has(k), `${f}: ${k}`).toBe(true);
+      const meta = languageById(lang);
+      expect(meta, `${lang} must be a listed language`).toBeTruthy();
+      const course = buildCommunityCourse(meta!, sw, tr);
+      expect(course.units.length, `${lang} should have playable units`).toBeGreaterThan(0);
+    }
+  });
+});

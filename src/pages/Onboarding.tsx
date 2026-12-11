@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { COURSE_META, cachedTranslations, metaOf } from '../content';
+import { COURSE_META, bundledTranslations, cachedTranslations, metaOf } from '../content';
 import { communityLanguages } from '../content/languages';
 import type { BaseLang, CourseId } from '../content/types';
 import { Mascot } from '../components/Mascot';
@@ -31,7 +31,7 @@ export function CourseGrid({ value, onPick }: { value: CourseId | null; onPick: 
         <p className="muted small" style={{ margin: '.6rem 0' }}>These courses grow as speakers translate lessons. Pick one to learn what's ready so far, or help build it.</p>
         <div className="list">
           {communityLanguages().map((l) => {
-            const n = Object.keys(cachedTranslations(l.id)).length;
+            const n = Object.keys({ ...bundledTranslations(l.id), ...cachedTranslations(l.id) }).length;
             return (
               <button key={l.id} type="button" className="list-item" aria-pressed={value === l.id} onClick={() => onPick(l.id)} style={{ textAlign: 'left', cursor: 'pointer', borderColor: value === l.id ? 'var(--primary)' : undefined }}>
                 <span className="grow"><b>{l.name}</b><br /><span className="small muted">{l.family} · {l.region}</span></span>
@@ -75,7 +75,7 @@ export default function Onboarding() {
           <p className="small muted" style={{ marginTop: '-.4rem' }}>“Our languages” in Kiswahili</p>
           <Mascot mood="wave" size={150} />
           <h1>Karibu! I'm Twiga.</h1>
-          <p className="muted" style={{ maxWidth: 420 }}>Learn Kiswahili, Gĩkũyũ, Dholuo, Kalenjin, Maa and Sheng — free forever, works offline, and built together with native speakers.</p>
+          <p className="muted" style={{ maxWidth: 420 }}>Learn Kiswahili, Af-Soomaali, Sheng, Gĩkũyũ, Dholuo and 40+ Kenyan languages — free forever, works offline, and built together with native speakers.</p>
           <div className="kikoi" style={{ width: 200 }} />
           <button className="btn block" style={{ maxWidth: 360 }} onClick={next}>Get started</button>
           <p className="small muted">No ads · No paywalls · No account needed</p>
