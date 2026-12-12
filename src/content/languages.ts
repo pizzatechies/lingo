@@ -20,7 +20,7 @@ export const LANGUAGES: KenyanLanguage[] = [
   { id: 'sw', name: 'Kiswahili', family: 'Bantu', region: 'All of Kenya', community: 'National language', course: 'sw' },
   { id: 'ki', name: 'Gĩkũyũ', family: 'Bantu', region: 'Central Kenya', community: '~8.1M people', course: 'ki' },
   { id: 'luy', name: 'Oluluhya', family: 'Bantu', region: 'Western Kenya', community: '~6.8M people', note: 'Many varieties — Lubukusu, Lulogooli, Olunyore, Luwanga, Lwidakho, Lwisukha, Olukabarasi, Olusamia and more. Say which one in the notes.' },
-  { id: 'kam', name: 'Kikamba', family: 'Bantu', region: 'Machakos · Kitui · Makueni', community: '~4.7M people' },
+  { id: 'kam', name: 'Kikamba', family: 'Bantu', region: 'Machakos · Kitui · Makueni', community: '~4.7M people', note: 'One sourced lesson so far (numbers 6–10, from Wiktionary). Kamba speakers: please add greetings, family and more in the course builder.' },
   { id: 'guz', name: 'Ekegusii', family: 'Bantu', region: 'Kisii · Nyamira', community: '~2.7M people' },
   { id: 'nyf', name: 'Kigiryama (Mijikenda)', family: 'Bantu', region: 'Coast', community: '~2.5M Mijikenda', note: 'Other Mijikenda languages (Chidigo, Chiduruma, Kichonyi, Kirabai…) are welcome as notes.' },
   { id: 'mer', name: 'Kimeru', family: 'Bantu', region: 'Meru · Tharaka-Nithi', community: '~2.0M people' },

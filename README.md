@@ -38,6 +38,8 @@ a beaded-necklace learning path) and its own mascot, Twiga the giraffe. The icon
 - **Community courses for every other language**: native speakers translate the Kiswahili course in the in-app
   **course builder** (or a CSV worksheet). A lesson goes live when 4+ of its translations are approved by votes or moderators,
   and keeps English *and* Kiswahili meanings, emoji and the full exercise engine.
+- **Starter worksheets:** `npx tsx scripts/make-starter-worksheets.ts <folder>` writes a 32-item CSV (5 lessons) for every
+  language still missing them; `npx tsx scripts/import-worksheet.ts <lang> <file.csv>` turns a filled sheet into bundled lessons.
 - To ship translations inside the app (offline, no server), save approved translations as `src/content/community/<lang>.json`
   (`{ "sw.w.maji": { "t": "…" }, … }`) — they are picked up automatically.
 
