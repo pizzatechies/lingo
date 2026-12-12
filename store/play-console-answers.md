@@ -1,7 +1,7 @@
 # Play Console answers (Data safety & content rating)
 
 ## App signing
-Use **Play App Signing** (the default for new apps). Upload `LughaZetu-1.8.aab`; it is signed with the
+Use **Play App Signing** (the default for new apps). Upload the latest `LughaZetu-<version>.aab` (currently `LughaZetu-2.1.aab`); it is signed with the
 **Pizza Technologies upload key**. Google generates and keeps the final app-signing key.
 
 ## Data safety form

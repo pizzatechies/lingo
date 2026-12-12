@@ -13,7 +13,8 @@ Lugha Zetu — "our languages" in Kiswahili — is a free, fun way to learn the 
 
 🌍 KENYAN LANGUAGES
 • Kiswahili — a complete 16-unit course, from greetings to the Swahili clock
-• Af-Soomaali, Sheng, Gĩkũyũ, Dholuo, Maa, Kalenjin and Afaan Borana — growing courses reviewed by native speakers
+• Af-Soomaali, Afaan Borana, Gabra, Orma, Sheng, Gĩkũyũ, Dholuo, Maa and Kalenjin — growing courses reviewed by native speakers
+• Starter lessons for Kipsigis, Nandi, Keiyo, Tugen, Samburu, Ng'aturkana and Kikamba
 • 40+ more Kenyan languages being built by their communities — help build yours!
 
 🎯 LEARN BY DOING

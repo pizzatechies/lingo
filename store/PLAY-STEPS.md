@@ -15,7 +15,7 @@ You need: a Google account, a phone for verification, and the one-time **US$25**
    - App icon: `icon-512.png` · Feature graphic: `feature-graphic-1024x500.png` · Phone screenshots: `screenshots/` (2–8)
 5. **Upload the app** (Test and release → Testing → **Internal testing** → Create new release):
    - Keep **Play App Signing** on (Google creates and keeps the final signing key).
-   - Upload `LughaZetu-1.8.aab`. Add your own email as a tester and install it from the link Google gives you.
+   - Upload the latest `LughaZetu-<version>.aab` (currently `LughaZetu-2.1.aab`). Add your own email as a tester and install it from the link Google gives you.
 6. **Go public**: new personal accounts must run a **closed test with at least 12 testers for 14 days** before production
    access. Organization accounts can usually go straight to Production → Create new release → upload the same AAB.
 
